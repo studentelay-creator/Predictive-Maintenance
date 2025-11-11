@@ -10,7 +10,7 @@ from sklearn.ensemble import RandomForestClassifier
 from xgboost import XGBClassifier
 
 
-df_raw = pd.read_csv("/final_submit/MetroPT3.csv", parse_dates=["timestamp"])
+df_raw = pd.read_csv("MetroPT3.csv", parse_dates=["timestamp"])
 df_raw.rename(columns={'Unnamed: 0': 'Timesteps'}, inplace=True)
 print("Raw data shape:", df_raw.shape)
 print("Raw data sample:\n", df_raw.head())
